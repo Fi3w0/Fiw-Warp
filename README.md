@@ -1,5 +1,7 @@
 # Fiw Warp
 
+**Download:** [Modrinth](https://modrinth.com/mod/fiw-warp) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fiw-warp)
+
 A lightweight, **server-side** teleport mod, written in Kotlin, with matching releases for:
 
 | Minecraft | Loaders | Java |
