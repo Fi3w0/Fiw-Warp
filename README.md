@@ -1,6 +1,6 @@
 # Fiw Warp
 
-**Download:** [Modrinth](https://modrinth.com/mod/fiw-warp) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fiw-warp)
+**Download:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fiw-warp)
 
 A lightweight, **server-side** teleport mod, written in Kotlin, with matching releases for:
 
@@ -184,7 +184,7 @@ Forge/NeoForge require the Kotlin for Forge distribution matching that Minecraft
 
 CI builds and boots every production jar, exercises console commands, and restarts the
 world. A successful push to `main` with a new root `mod_version` publishes all twelve jars
-and syncs `MODRINTH.md`. The tag workflow remains a recovery path.
+to GitHub and CurseForge. The tag workflow remains a recovery path.
 
 ## License
 
